@@ -1,0 +1,12 @@
+{
+  "host": "127.0.0.1",
+  "port": 8766,
+  "allow_origins": "*",
+  "include_revlog_entries": 50,
+  "strip_html_in_fields": true,
+  "max_field_length": 4000,
+  "deck_summary_top_leeches": 10,
+  "deck_summary_recent_days": 14,
+  "deck_summary_difficulty_sample": 300,
+  "main_thread_timeout_secs": 15
+}

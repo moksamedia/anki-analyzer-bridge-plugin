@@ -1,0 +1,10 @@
+{
+  "package": "anki_ai_bridge",
+  "name": "AI Bridge (HTTP API for AI tools)",
+  "mod": 0,
+  "min_point_version": 50,
+  "max_point_version": 0,
+  "conflicts": [],
+  "author": "andrew",
+  "description": "Local HTTP server that exposes card scheduling, FSRS state, review history, and deck summaries to companion web tools. Pairs with the anki-analyzer web app."
+}
